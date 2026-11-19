@@ -13,7 +13,7 @@ The system takes multiple RGBD streams captured from different viewpoints of the
 
 
 
-https://github.com/user-attachments/assets/fa5afc9f-9428-454a-b65b-6db82795a7d4
+https://github.com/user-attachments/assets/e21003fd-1d6d-4750-9b42-2137d51a0585
 
 
 
