@@ -15,9 +15,10 @@ The system takes multiple RGBD streams captured from different viewpoints of the
 
 https://github.com/user-attachments/assets/1909325b-9f7d-44cc-ada5-f1cf5df32fb1
 
-<video controls width="800">
-  <source src="./assets/quest3_threecamera.mp4" type="video/mp4">
-</video>
+
+https://github.com/user-attachments/assets/8d443911-1518-4f36-a8cb-ccbf5c412b96
+
+
 
 ## Hardware Requirements
 - Multiple Intel RealSense cameras (D455 depth cameras used for development)
