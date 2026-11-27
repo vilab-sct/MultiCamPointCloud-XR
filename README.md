@@ -58,7 +58,7 @@ The VR server window corresponds to the direct viewport of the VR headset. Use k
 
 
 ## Notes
-The current LUMOS implementation supports telepresence only within a local area network. The Quest 3 headset must reside on the same LAN as the host PC. The public network version is under development.
+The current LUMOS implementation supports telepresence only within a local area network. The Quest 3 headset must reside on the same LAN as the host PC. Public network version is under development.
 
 ## Copyright
 Copyright © All Rights Reserved. No reproduction, redistribution, modification or commercial use of any part of this project is permitted without written authorization.
