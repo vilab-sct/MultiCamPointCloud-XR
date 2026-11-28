@@ -45,9 +45,9 @@ https://github.com/user-attachments/assets/8d443911-1518-4f36-a8cb-ccbf5c412b96
 3. Install the Headset App：Install the provided `LUMOS.apk` on the Meta Quest 3 headset.
 4. Launch the point cloud computation server (`pointcloudserver`):
 
-   a. **Extrinsic Calibration Setup**: We recommend setting up the VGGT environment for automatic multi-camera extrinsic estimation. LUMOS can still run without VGGT, but you must provide multi-camera extrinsics manually. Refer to `extrinsics_multi.json` in the project directory for the required format.
+   a. Extrinsic Calibration Setup: We recommend setting up the VGGT environment for automatic multi-camera extrinsic estimation. LUMOS can still run without VGGT, but you must provide multi-camera extrinsics manually. Refer to `extrinsics_multi.json` in the project directory for the required format.
 
-   b. **Run the Code**: Activate your Python environment, navigate into the `VR_pointcloudserver` folder, and run `python main.py`. Install missing dependencies (Open3D, GPU-enabled PyTorch, OpenCV, etc.) following the error prompts.
+   b. Run the Code: Activate your Python environment, navigate into the `VR_pointcloudserver` folder, and run `python main.py`. Install missing dependencies (Open3D, GPU-enabled PyTorch, OpenCV, etc.) following the error prompts.
 
    c. After startup, the GUI will appear. If the VGGT environment is available, click the **VGGT process** button to perform initial extrinsic estimation. VGGT estimation results are approximate; use keyboard shortcuts to manually fine-tune extrinsics afterward. If you already have an extrinsic file, click the **Load extrinsic file** button to load parameters and align point clouds.
 
