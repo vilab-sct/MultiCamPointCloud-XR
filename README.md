@@ -7,8 +7,6 @@ Multiple-Camera-Based Real-Time Telepresence Technology
 [![Download LUMOS v0.1](https://img.shields.io/badge/Download-LUMOS_v0.1-blue)](https://github.com/vilab-sct/MultiCamPointCloud-XR/releases/tag/0.1)
 > If the badge link fails, use direct URL:
 > https://github.com/vilab-sct/MultiCamPointCloud-XR/releases/tag/0.1
->
-> **Previous version:**  https://github.com/vilab-sct/MultiCamPointCloud-2D
 
 LUMOS reconstructs scenes in real time from multi-camera captures and enables users to remotely observe the scene immersively via a VR headset. Target applications include remote immersive touring, telemedicine, and remote robotic teleoperation.
 The system takes multiple RGBD streams captured from different viewpoints of the same scene as input and delivers real-time (30-60 fps) remote visualization through a VR headset.
