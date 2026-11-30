@@ -1,7 +1,7 @@
 # MultiCamPointCloud-XR
 Multiple-Camera-Based Real-Time Telepresence Technology
 
-# LUMOS: Lightweight Uninterrupted Multi‑camera Online Stream fusion for XR Telepresence
+# LUMOS: Lightweight Uninterrupted Multi‑camera Online Stream fusion for Extended Reality Telepresence
 ## 📥 Quick Download
 **Pre-built executable package (Windows):**
 [![Download LUMOS v0.1](https://img.shields.io/badge/Download-LUMOS_v0.1-blue)](https://github.com/vilab-sct/MultiCamPointCloud-XR/releases/tag/v0.1)
