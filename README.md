@@ -11,8 +11,8 @@ Multiple-Camera-Based Real-Time Telepresence Technology
 > **Previous version:** https://github.com/vilab-sct/MultiCamPointCloud-2D
 > 
 
-LUMOS reconstructs scenes in real time from multi-camera captures and enables users to remotely observe the scene immersively via a VR headset. Target applications include remote immersive touring, telemedicine, and remote robotic teleoperation.
-The system takes multiple RGBD streams captured from different viewpoints of the same scene as input and delivers real-time (30-60 fps) remote visualization through a VR headset.
+LUMOS reconstructs scenes in real time from multi-camera captures and enables users to remotely observe the scene immersively via a XR headset. Target applications include remote immersive touring, telemedicine, and remote robotic teleoperation.
+The system takes multiple RGBD streams captured from different viewpoints of the same scene as input and delivers real-time (30-60 fps) remote visualization through a XR headset.
 
 
 
@@ -25,7 +25,7 @@ https://github.com/user-attachments/assets/8d443911-1518-4f36-a8cb-ccbf5c412b96
 
 ## Hardware Requirements
 - Multiple Intel RealSense cameras (D455 depth cameras used for development)
-- One PCVR headset (Meta Quest 3 used for development)
+- One PCXR headset (Meta Quest 3 used for development)
 - Windows PC with NVIDIA GPU (RTX 2060 or higher; RTX 3060+ recommended)
 > Linux performance has not been evaluated.
 
@@ -50,18 +50,18 @@ https://github.com/user-attachments/assets/8d443911-1518-4f36-a8cb-ccbf5c412b96
 
    a. Extrinsic Calibration Setup: We recommend setting up the VGGT environment for automatic multi-camera extrinsic estimation. LUMOS can still run without VGGT, but you must provide multi-camera extrinsics manually. Refer to `extrinsics_multi.json` in the project directory for the required format.
 
-   b. Run the Code: Activate your Python environment, navigate into the `VR_pointcloudserver` folder, and run `python main.py`. Install missing dependencies (Open3D, GPU-enabled PyTorch, OpenCV, etc.) following the error prompts.
+   b. Run the Code: Activate your Python environment, navigate into the `pointcloudserver` folder, and run `python main.py`. Install missing dependencies (Open3D, GPU-enabled PyTorch, OpenCV, etc.) following the error prompts.
 
    c. After startup, the GUI will appear. If the VGGT environment is available, click the **VGGT process** button to perform initial extrinsic estimation. VGGT estimation results are approximate; use keyboard shortcuts to manually fine-tune extrinsics afterward. If you already have an extrinsic file, click the **Load extrinsic file** button to load parameters and align point clouds.
 
    d. Once extrinsics are properly aligned, click the **ENABLE_IPC_OUTPUT** button. The point cloud server GUI will pause and start streaming point cloud data to the VR server (this is expected behavior, not a crash).
 
 5. After completing step 4, start the VR server executable (`VR_server.exe`).
-The VR server window corresponds to the direct viewport of the VR headset. Use keyboard inputs to adjust the point cloud position so the scene displays correctly inside VR.
+The VR server window corresponds to the direct viewport of the XR headset. Use keyboard inputs to adjust the point cloud position so the scene displays correctly inside XR.
 6. Put on the Meta Quest 3 headset and launch the LUMOS application. You should now be able to view the multi-camera remote scene in real time.
 
 ## Troubleshooting
-- No point cloud displayed in VR: Double-check extrinsic calibration and confirm `pointcloudserver` successfully enables VR output.
+- No point cloud displayed in XR: Double-check extrinsic calibration and confirm `pointcloudserver` successfully enables XR output.
 - Camera frame drops: Use native USB 3.0 ports. Avoid passive USB hubs when connecting multiple cameras.
 
 
