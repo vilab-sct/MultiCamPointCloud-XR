@@ -25,7 +25,7 @@ https://github.com/user-attachments/assets/8d443911-1518-4f36-a8cb-ccbf5c412b96
 
 ## Hardware Requirements
 - Multiple Intel RealSense cameras (D455 depth cameras used for development)
-- One PCXR headset (Meta Quest 3 used for development)
+- One PCVR headset (Meta Quest 3 used for development)
 - Windows PC with NVIDIA GPU (RTX 2060 or higher; RTX 3060+ recommended)
 > Linux performance has not been evaluated.
 
@@ -57,11 +57,11 @@ https://github.com/user-attachments/assets/8d443911-1518-4f36-a8cb-ccbf5c412b96
    d. Once extrinsics are properly aligned, click the **ENABLE_IPC_OUTPUT** button. The point cloud server GUI will pause and start streaming point cloud data to the VR server (this is expected behavior, not a crash).
 
 5. After completing step 4, start the VR server executable (`VR_server.exe`).
-The VR server window corresponds to the direct viewport of the XR headset. Use keyboard inputs to adjust the point cloud position so the scene displays correctly inside XR.
+The VR server window corresponds to the direct viewport of the VR headset. Use keyboard inputs to adjust the point cloud position so the scene displays correctly inside VR.
 6. Put on the Meta Quest 3 headset and launch the LUMOS application. You should now be able to view the multi-camera remote scene in real time.
 
 ## Troubleshooting
-- No point cloud displayed in XR: Double-check extrinsic calibration and confirm `pointcloudserver` successfully enables XR output.
+- No point cloud displayed in VR: Double-check extrinsic calibration and confirm `pointcloudserver` successfully enables VR output.
 - Camera frame drops: Use native USB 3.0 ports. Avoid passive USB hubs when connecting multiple cameras.
 
 
