@@ -12,7 +12,7 @@ Multiple-Camera-Based Real-Time Telepresence Technology
 > 
 
 LUMOS reconstructs scenes in real time from multi-camera captures and enables users to remotely observe the scene immersively via a XR headset. Target applications include remote immersive touring, telemedicine, and remote robotic teleoperation.
-The system takes multiple RGBD streams captured from n different viewpoints (LUMOS supports any number of cameras theoretically) of the same scene as input and delivers real-time (30-60 fps) remote visualization through a XR headset.
+The system takes multiple RGBD streams captured from n different viewpoints (Theoretically, LUMOS supports any number of cameras.) of the same scene as input and delivers real-time (30-60 fps) remote visualization through a XR headset.
 
 
 
